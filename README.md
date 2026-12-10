@@ -68,6 +68,13 @@ Reporting date: 31 December 2026.
 
 ---
 
+## 📁 Files Included
+
+- 📘 [Excel Governance Coordination Tracker](Executive_Governance_Coordination_Tracker.xlsx) — Interactive workbook containing the governance trackers, linked calculations and executive dashboard.
+- 📄 [Executive Governance Dashboard](Executive_Governance_Dashboard.pdf) — PDF preview of the annual governance dashboard.
+
+---
+
 ## 🛠️ Tools and Techniques
 
 - Microsoft Excel
@@ -107,13 +114,7 @@ The workbook is designed to be adaptable across a range of organisational enviro
 - Public sector organisations
 - Corporate governance teams
 
-The workbook could be hosted within Microsoft SharePoint or Teams to support collaborative access, with the potential for integration with Power BI for enhanced reporting and visualisation.
-
----
-
-## 📁 Files Included
-
-- Excel Governance Coordination Tracker workbook
+The workbook could be hosted within Microsoft SharePoint or Teams to support collaborative access, with potential integration with Power BI for enhanced reporting and visualisation.
 
 ---
 
