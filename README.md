@@ -29,6 +29,7 @@ The project uses a simulated 2026 annual governance dataset comprising seven com
 
 | Worksheet | Purpose |
 |---|---|
+| Start Here | Introduction to the workbook |
 | Executive_Dashboard | Executive KPI and annual governance performance reporting |
 | Master_Tracker | Meeting management, governance documentation and archive tracking |
 | Action_Tracker | Action ownership, priorities, deadlines and progress monitoring |
